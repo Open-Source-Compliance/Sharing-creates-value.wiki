@@ -1,3 +1,12 @@
+## 2018-08-30
+
+We (Michael J and Hanna) looked at Lars' PR and requested some changes.
+
+### Tasks
+
+* @Hanna: incorporate pull request review of Lars' changes
+* @Michael J: change titles in diagram to reflect glossary
+
 ## 2018-08-23
 
 ### Decisions
