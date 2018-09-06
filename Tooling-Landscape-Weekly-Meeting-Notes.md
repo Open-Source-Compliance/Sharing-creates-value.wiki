@@ -1,3 +1,15 @@
+## 2018-09-06
+
+### Participants
+
+Lars, Sandro, Michael P, Hanna
+
+### Tasks
+
+* @Lars: Update glossary as discussed in meeting (based on Michael J's review)
+* @Michael P: Update diagram
+* @everyone: Prepare next meeting by locating tools in the diagram
+
 ## 2018-08-30
 
 We (Michael J and Hanna) looked at Lars' PR and requested some changes.
