@@ -1,3 +1,24 @@
+## 2018-09-13
+
+### Participants
+
+Sandro, Michael P., Michael J., Lars
+
+### Discussion
+
+* Presentation about compliance envelope: https://events.static.linuxfound.org/sites/events/files/slides/%28FINAL%29Mr.%20Mark%20Gisi.pdf
+
+### Tasks
+
+* FOSS bundle generator: Think about a more appropriate name and document it in the Pull Request. Compliance Envelop?
+* Change Example for internal Artifact Repository to https://archiva.apache.org/index.cgi
+* Add open/non commercial examples where possible
+* Remove ECCN classifications form glossary
+* Rename Component Clearing to Component Analysis Service
+* Add License Scanner as component used by Component Analysis Service
+* No interfaces in the component diagram
+* Make a picture of the company own infrastructure
+
 ## 2018-09-06
 
 ### Participants
