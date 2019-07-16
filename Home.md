@@ -23,8 +23,8 @@ You can jump right by joining our mailing list:
 
 * This project works on open source tooling for automation and CI/CD around open source compliance
 * We are particularly interested regarding the deployment of such tooling:
-** in support of OpenChain, the industry standard for open source compliance
-** configured in a way that can be adopted and deployed by supplier companies of any size and in any market
+  * in support of OpenChain, the industry standard for open source compliance
+  * configured in a way that can be adopted and deployed by supplier companies of any size and in any market
 
 From a high level, OpenChain identifies the key requirements of a quality open source compliance program in its specification. It provides extensive reference material for effective open source training and management and certification options for organizations to show they meet these requirements. However, it outlines process inflection points, not the context of each process. We are seeking to support this initiative by delivering a robust reference automation solution for checking inbound, internal development and outbound software for open source components. 
 
