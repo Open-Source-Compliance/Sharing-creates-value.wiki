@@ -34,7 +34,7 @@ From a high level, OpenChain identifies the key requirements of a quality open s
 * [Open Compliance Program](https://compliance.linuxfoundation.org/)
 * [Copyleft.org](https://copyleft.org/)
 * [Open Source License Checklists by OSADL eG](https://www.osadl.org/Open-Source-License-Checklists.oss-compliance-lists.0.html)
-* [Open Source License Compliance Handbook](https://github.com/finos-osr/OSLC-handbook) provided by [FINOS Foundation}(https://www.finos.org/)
+* [Open Source License Compliance Handbook](https://github.com/finos-osr/OSLC-handbook) provided by [FINOS Foundation](https://www.finos.org/)
 * [ClearlyDefined](https://docs.clearlydefined.io/)
 * [Reuse](https://reuse.software/) project run by the [Free Software Foundation Europe](https://fsfe.org/)
 
