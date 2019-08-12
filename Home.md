@@ -13,11 +13,14 @@ This activity is part of the OpenChain Project. Here is a brief description of t
 * The OpenChain Project has various Work Groups where volunteers work on specific compliance challenges. Some Work Groups like Automotive and Tooling are global, some like the Japan Work Group are local.
 * The OpenChain Project Tooling Work Group is using the Sharing Creates Value GitHub Repository and OSS Compliance Tooling mailing list to coordinate activity around open source compliance tooling. 
 
-## Our Mailing List
+## Our communication channels
 
 You can jump right by joining our mailing list:
 * Subscription page: https://groups.io/g/oss-based-compliance-tooling
 * Email address: oss-based-compliance-tooling@groups.io
+
+You are also welcome to join our slack channel:
+* Slack: https://join.slack.com/t/ossbasedcompl-bhx9742/shared_invite/enQtNzA5OTc3OTAwMjExLWNhYWVkZDk2Y2RlNDI4ODI2NzQyNDU5ZWE4ODRmZWI1ZmM1MzA4ZTc2MTdkZGFhMzc2NmUyODRhNDZjNWI5Njc
 
 ## Our Meeting Minutes
 
