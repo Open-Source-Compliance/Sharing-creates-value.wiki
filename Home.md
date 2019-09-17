@@ -19,6 +19,8 @@ You are also welcome to join our slack channel:
 
 ## Our Meeting Minutes
 
+Note that we agreed that meetings held in in person are under the [Chatham House Rule](https://en.wikipedia.org/wiki/Chatham_House_Rule)
+
 * [Meetings about Open Source Compliance](https://github.com/Open-Source-Compliance/Sharing-creates-value/tree/master/Tooling-Landscape/Meeting-Material) 
 * [Meetings about the Current Tooling Landscape]( https://github.com/Open-Source-Compliance/Sharing-creates-value/wiki/Tooling-Landscape-Weekly-Meeting-Notes) 
 
