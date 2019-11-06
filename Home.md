@@ -15,7 +15,7 @@ You can jump right by joining our mailing list:
 * Email address: oss-based-compliance-tooling@groups.io
 
 You are also welcome to join our slack channel:
-* Slack: https://join.slack.com/t/ossbasedcompl-bhx9742/shared_invite/enQtNzA5OTc3OTAwMjExLWNhYWVkZDk2Y2RlNDI4ODI2NzQyNDU5ZWE4ODRmZWI1ZmM1MzA4ZTc2MTdkZGFhMzc2NmUyODRhNDZjNWI5Njc
+* Slack: https://join.slack.com/t/ossbasedcompl-bhx9742/shared_invite/enQtODE2MTMxNzUyNDY1LWQyNWVlNzkyMjhhOWUyNDdjNDJlMzk0YzU0NDUwNzQ2YzY0Mzc1N2Y2NjhhZGEyN2JmNDE0ZTg2MTBjYmM3MWI
 
 ## Our Meeting Minutes
 
