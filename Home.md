@@ -6,7 +6,7 @@ This work group is focused on reducing resource costs and improving the quality 
 * We are making turn-key Open Source tooling for Open Source Compliance
 * We are considering what open data database(s) can support this
 * We plan to work with existing projects to make this happen
-(FOSSology, ScanCode, Software Heritage, SPDX, sw360, sw360antenna, ClearlyDefined)
+(FOSSology, OSS Review Toolkit, ScanCode, Software Heritage, SPDX, sw360, sw360antenna, ClearlyDefined)
 
 ## Our communication channels
 
