@@ -49,4 +49,4 @@ From a high level, OpenChain identifies the key requirements of a quality open s
 
 ### Background Context: Reference Slide Decks
 
-* [Initial Slide Deck for the Project](https://github.com/Open-Source-Compliance/Sharing-creates-value/blob/master/Tooling-Landscape/Meeting-Material/Meeting-20180706/036%20OSS%20OBT%2020180706%20Introduction.odp) 
+* [Initial Slide Deck for the Project](https://github.com/Open-Source-Compliance/Sharing-creates-value/blob/master/Templates/OSS-Tooling-Group-One-Pager-8.pdf) 
